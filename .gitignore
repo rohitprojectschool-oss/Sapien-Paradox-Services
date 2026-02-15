@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SQLite (if still present)
+db.sqlite3
+
+# Logs
+*.log
+
+# Environment files (if you use them)
+.env
+
+# Mac system files
+.DS_Store
+
+# Django static files
+/staticfiles/

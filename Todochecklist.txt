@@ -1,0 +1,2 @@
+- Use .env for secret code in settings.py
+- 
